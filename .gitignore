@@ -1,0 +1,15 @@
+# 環境変数（Supabase キーなど機密情報を含む）
+.env
+.env.local
+.env.*.local
+
+# 依存パッケージ
+node_modules
+
+# ビルド成果物
+dist
+
+# エディタ・OS 設定
+.vscode
+.DS_Store
+Thumbs.db
